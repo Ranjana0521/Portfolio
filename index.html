@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ranjana | AI Developer Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Custom Cursor Glow -->
+  <div id="cursor-glow"></div>
+
+  <!-- 3D Particle Background -->
+  <canvas id="bg-canvas"></canvas>
+
+  <nav class="navbar">
+    <div class="logo">R</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero hidden">
+      <div class="hero-content">
+        <h1 class="glitch-text">Hello, I'm <br> <span class="highlight">Ranjana H</span></h1>
+        <h3 class="hero-role">Computer Science and Engineering Student</h3>
+        <h2 class="subtitle">AI Developer | ML Engineer | Full Stack Developer</h2>
+        <p class="description">"Frontend is the handshake; <br> Backend is the heartbeat."</br></p>
+        <div class="hero-socials">
+          <div class="resume-btn-container">
+            <a href="RANJANA H (1).pdf" target="_blank" class="btn btn-primary resume-btn"><i class="fas fa-file-alt"></i> Resume</a>
+          </div>
+          <a href="https://github.com/Ranjana0521" target="_blank" aria-label="GitHub"><i class="fab fa-github icon-github"></i></a>
+          <a href="https://www.linkedin.com/in/ranjana-h-21052005-/" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn"><i class="fab fa-linkedin-in icon-linkedin"></i></a>
+          <a href="https://www.instagram.com/ranjana__gowda_/" target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram"><i class="fab fa-instagram icon-instagram"></i></a>
+          <a href="mailto:ranjanah0521@gmail.com" aria-label="Email"><i class="fas fa-envelope icon-email"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about hidden">
+      <div class="about-grid">
+        <div class="about-text-container">
+          <h2 class="section-title"><span class="highlight">Who</span> I am</h2>
+          <div class="glass-card about-card">
+            <p class="about-text">
+              <span class="keyword">Results-driven Artificial Intelligence and Machine Learning</span> student with a passion for creating impactful, intelligent solutions.
+            </p>
+            <p class="about-text">
+              I build <span class="keyword">data-driven</span> applications and use <span class="keyword">creative problem solving</span> to power modern systems and user experiences.
+            </p>
+            <p class="about-text">
+              My work combines engineering excellence with <span class="keyword">data-driven creative problem solving</span>, using <span class="keyword">machine learning frameworks</span> and <span class="keyword">full-stack development</span> to deliver production-ready solutions.
+            </p>
+          </div>
+        </div>
+        <div class="about-image">
+          <div class="popout-wrapper">
+            <div class="circle-bg"></div>
+            <div class="circle-container">
+              <img src="images/profile.jpeg" alt="Ranjana Profile" class="img-base">
+            </div>
+            <img src="images/profile.jpeg" alt="Ranjana Profile" class="img-popout">
+          </div>
+          <div class="about-stats">
+            <div class="about-stat-card">
+              <span class="stat-title">6+ Projects</span>
+              <span class="stat-subtitle">Live & deployed</span>
+            </div>
+            <div class="about-stat-card">
+              <span class="stat-title">Open to</span>
+              <span class="stat-subtitle">Opportunities</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects hidden">
+      <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+      <div class="scroll-indicator"><i class="fas fa-arrows-alt-h"></i> Swipe to explore</div>
+
+      <div class="projects-grid horizontal-scroll">
+        <!-- Project 1 -->
+        <div class="project-card glass-card tilt-effect">
+          <div class="project-image image-comparison">
+            <img src="images/proj_talentrank.png" alt="TalentRank AI Before" class="img-before"
+              style="filter: grayscale(100%);">
+            <img src="images/proj_talentrank.png" alt="TalentRank AI After" class="img-after">
+            <input type="range" min="0" max="100" value="50" class="slider"
+              aria-label="Percentage of before photo shown">
+            <div class="slider-line">
+              <div class="slider-button"><i class="fas fa-arrows-alt-h"></i></div>
+            </div>
+            <div class="project-overlay">
+              <div class="overlay-buttons">
+                <a href="https://github.com/Ranjana0521/TalentRank-AI-Intelligent-Resume-Screening-ATS-Optimization-Platform"
+                  target="_blank" class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#" class="btn btn-secondary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>TalentRank AI</h3>
+            <p>Resume Screening ATS Optimization Platform using advanced NLP.</p>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card glass-card tilt-effect">
+          <div class="project-image image-comparison">
+            <img src="images/proj_fraud.png" alt="DeepDetect Before" class="img-before"
+              style="filter: grayscale(100%);">
+            <img src="images/proj_fraud.png" alt="DeepDetect After" class="img-after">
+            <input type="range" min="0" max="100" value="50" class="slider"
+              aria-label="Percentage of before photo shown">
+            <div class="slider-line">
+              <div class="slider-button"><i class="fas fa-arrows-alt-h"></i></div>
+            </div>
+            <div class="project-overlay">
+              <div class="overlay-buttons">
+                <a href="https://github.com/Ranjana0521/DeepDetect-AI-Powered-Credit-Card-Fraud-Detection-System"
+                  target="_blank" class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#" class="btn btn-secondary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>DeepDetect</h3>
+            <p>AI-Powered Credit Card Fraud Detection System ensuring secure transactions.</p>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card glass-card tilt-effect">
+          <div class="project-image image-comparison">
+            <img src="images/proj_movie.png" alt="AI Movie Recommendation Before" class="img-before"
+              style="filter: grayscale(100%);">
+            <img src="images/proj_movie.png" alt="AI Movie Recommendation After" class="img-after">
+            <input type="range" min="0" max="100" value="50" class="slider"
+              aria-label="Percentage of before photo shown">
+            <div class="slider-line">
+              <div class="slider-button"><i class="fas fa-arrows-alt-h"></i></div>
+            </div>
+            <div class="project-overlay">
+              <div class="overlay-buttons">
+                <a href="https://github.com/Ranjana0521/AI-Powered-Movie-Recommendation-Engine" target="_blank"
+                  class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#" class="btn btn-secondary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>CineMatch AI</h3>
+            <p>AI-Powered Movie Recommendation Engine based on user behavior.</p>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card glass-card tilt-effect">
+          <div class="project-image image-comparison">
+            <img src="images/proj_fakenews.png" alt="Fake News Detection Before" class="img-before"
+              style="filter: grayscale(100%);">
+            <img src="images/proj_fakenews.png" alt="Fake News Detection After" class="img-after">
+            <input type="range" min="0" max="100" value="50" class="slider"
+              aria-label="Percentage of before photo shown">
+            <div class="slider-line">
+              <div class="slider-button"><i class="fas fa-arrows-alt-h"></i></div>
+            </div>
+            <div class="project-overlay">
+              <div class="overlay-buttons">
+                <a href="https://github.com/Ranjana0521/News-Article-Classification-Fake-vs-Real-" target="_blank"
+                  class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#" class="btn btn-secondary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>TruthGuard</h3>
+            <p>Fake News Detection System and News Article Classification AI.</p>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card glass-card tilt-effect">
+          <div class="project-image image-comparison">
+            <img src="images/proj_signlang.png" alt="Sign Language Recognition Before" class="img-before"
+              style="filter: grayscale(100%);">
+            <img src="images/proj_signlang.png" alt="Sign Language Recognition After" class="img-after">
+            <input type="range" min="0" max="100" value="50" class="slider"
+              aria-label="Percentage of before photo shown">
+            <div class="slider-line">
+              <div class="slider-button"><i class="fas fa-arrows-alt-h"></i></div>
+            </div>
+            <div class="project-overlay">
+              <div class="overlay-buttons">
+                <a href="https://github.com/Ranjana0521/Sign-language-recognizer" target="_blank"
+                  class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#" class="btn btn-secondary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>SignSense</h3>
+            <p>Computer Vision based Sign Language Recognition System.</p>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card glass-card tilt-effect">
+          <div class="project-image image-comparison">
+            <img src="images/proj_sentrya.png" alt="Sentrya AI Fraud Detection Before" class="img-before"
+              style="filter: grayscale(100%);" onerror="this.src='images/proj_fraud.png'">
+            <img src="images/proj_sentrya.png" alt="Sentrya AI Fraud Detection After" class="img-after"
+              onerror="this.src='images/proj_fraud.png'">
+            <input type="range" min="0" max="100" value="50" class="slider"
+              aria-label="Percentage of before photo shown">
+            <div class="slider-line">
+              <div class="slider-button"><i class="fas fa-arrows-alt-h"></i></div>
+            </div>
+            <div class="project-overlay">
+              <div class="overlay-buttons">
+                <a href="https://github.com/Ranjana0521/Sentrya-Advaya2.0-Hackathon" target="_blank"
+                  class="btn btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#" class="btn btn-secondary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Sentrya</h3>
+            <p>Built a production-level AI fraud detection platform with real-time risk scoring using XGBoost and
+              anomaly detection.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills hidden">
+      <h2 class="section-title">What I <span class="highlight">build</span> with</h2>
+
+      <div class="skills-container">
+        <div class="skills-row">
+          <div class="skill-category glass-card">
+            <h3><i class="fas fa-code"></i> Development</h3>
+            <div class="skill-grid two-column-grid">
+              <div class="skill-item"><i class="fab fa-python"></i><span>Python & C Programming</span></div>
+              <div class="skill-item"><i class="fas fa-project-diagram"></i><span>Data Structures</span></div>
+              <div class="skill-item"><i class="fas fa-laptop-code"></i><span>Full-Stack Development</span></div>
+              <div class="skill-item"><i class="fas fa-database"></i><span>DBMS</span></div>
+              <div class="skill-item"><i class="fas fa-network-wired"></i><span>REST APIs</span></div>
+              <div class="skill-item"><i class="fas fa-layer-group"></i><span>NOSQL</span></div>
+              <div class="skill-item"><i class="fas fa-flask"></i><span>Machine Learning</span></div>
+              <div class="skill-item"><i class="fab fa-html5"></i><span>HTML/CSS</span></div>
+              <div class="skill-item"><i class="fab fa-js-square"></i><span>JavaScript</span></div>
+              <div class="skill-item"><i class="fab fa-css3-alt"></i><span>Generative AI</span></div>
+            </div>
+          </div>
+
+          <div class="skill-category glass-card">
+            <h3><i class="fas fa-tools"></i> Tools & Infra</h3>
+            <div class="skill-grid two-column-grid">
+              <div class="skill-item"><i class="fas fa-fire"></i><span>Firebase</span></div>
+              <div class="skill-item"><i class="fas fa-server"></i><span>Flask</span></div>
+              <div class="skill-item"><i class="fab fa-git-alt"></i><span>Git/GitHub</span></div>
+              <div class="skill-item"><i class="fab fa-github"></i><span>React</span></div>
+              <div class="skill-item"><i class="fas fa-code"></i><span>VS Code</span></div>
+              <div class="skill-item"><i class="fas fa-book-open"></i><span>Jupyter</span></div>
+              <div class="skill-item"><i class="fab fa-figma"></i><span>Figma</span></div>
+              <div class="skill-item"><i class="fas fa-rocket"></i><span>Vercel</span></div>
+              <div class="skill-item"><i class="fas fa-file-code"></i><span>LaTeX</span></div>
+              <div class="skill-item"><i class="fas fa-meteor"></i><span>Antigravity</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="soft-skills-row">
+          <div class="skill-category glass-card">
+            <h3><i class="fas fa-users"></i> Soft Skills</h3>
+            <div class="skill-grid">
+              <div class="skill-item"><i class="fas fa-comments"></i><span>Communication</span></div>
+              <div class="skill-item"><i class="fas fa-flag"></i><span>Leadership</span></div>
+              <div class="skill-item"><i class="fas fa-lightbulb"></i><span>Problem Solving & Analytical Thinking</span></div>
+              <div class="skill-item"><i class="fas fa-clock"></i><span>Time Management</span></div>
+              <div class="skill-item"><i class="fas fa-users-cog"></i><span>Team Collaboration</span></div>
+              <div class="skill-item"><i class="fas fa-sync-alt"></i><span>Adaptability</span></div>
+              <div class="skill-item"><i class="fas fa-paint-brush"></i><span>Creativity & Innovation</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="experience hidden">
+      <h2 class="section-title">Work <span class="highlight">Experience</span></h2>
+      <div class="experience-container">
+        <div class="experience-card glass-card">
+          <div class="exp-header">
+            <h3>Artificial Intelligence & Machine Learning Intern</h3>
+            <span class="exp-date">1st January 2026 - 30th April 2026</span>
+          </div>
+          <h4 class="exp-company">Elevate Labs</h4>
+          <ul class="exp-description">
+            <li>Gained practical experience in developing intelligent systems, data-driven solutions, and user-focused applications.</li>
+            <li>Strengthened my problem-solving, model-building, and end-to-end project development skills in a fast-paced learning environment.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS & CERTIFICATIONS -->
+    <section id="achievements" class="achievements hidden">
+      <h2 class="section-title">Achievements & <span class="highlight">Certifications</span></h2>
+      <div class="achievements-grid">
+        <div class="achievement-card glass-card">
+          <i class="fas fa-trophy highlight"></i>
+          <div class="ach-content">
+            <h3>Generative AI Leader</h3>
+            <p>Google Cloud Career Launchpad</p>
+          </div>
+        </div>
+        <div class="achievement-card glass-card">
+          <i class="fas fa-certificate highlight"></i>
+          <div class="ach-content">
+            <h3>Agentic AI: The Next Frontier in Engineering</h3>
+            <p>Earthling Aid Tech</p>
+          </div>
+        </div>
+        <div class="achievement-card glass-card">
+          <i class="fas fa-certificate highlight"></i>
+          <div class="ach-content">
+            <h3>Cloud Computing and Distributed Systems</h3>
+            <p>NPTL</p>
+          </div>
+        </div>
+        <div class="achievement-card glass-card">
+          <i class="fas fa-user-check highlight"></i>
+          <div class="ach-content">
+            <h3>Selected Participant</h3>
+            <p>AWS Bengaluru Summit 2026</p>
+          </div>
+        </div>
+        <div class="achievement-card glass-card">
+          <i class="fas fa-flag-checkered highlight"></i>
+          <div class="ach-content">
+            <h3>Hackathon & Ideathon Participant</h3>
+            <p>Participated in national-level hackathons and ideathon.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact hidden">
+      <div class="glass-card contact-card">
+        <h2 class="section-title">Let's <span class="highlight">Connect</span></h2>
+        <p>Interested in collaborating or have a question? Feel free to reach out!</p>
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/ranjana-h-21052005-/" target="_blank" rel="noopener noreferrer"
+            class="contact-item">
+            <i class="fab fa-linkedin icon-linkedin"></i>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://github.com/Ranjana0521" target="_blank" class="contact-item">
+            <i class="fab fa-github icon-github"></i>
+            <span>GitHub</span>
+          </a>
+          <a href="https://www.instagram.com/ranjana__gowda_/" target="_blank" rel="noopener noreferrer"
+            class="contact-item">
+            <i class="fab fa-instagram icon-instagram"></i>
+            <span>Instagram</span>
+          </a>
+          <a href="mailto:ranjanah0521@gmail.com" class="contact-item">
+            <i class="fas fa-envelope icon-email"></i>
+            <span>Email</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Ranjana. All rights reserved.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
