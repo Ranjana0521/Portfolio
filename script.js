@@ -23,7 +23,7 @@ document.addEventListener('mousemove', (e) => {
 });
 
 // Expand glow when hovering over clickable elements
-const interactables = document.querySelectorAll('a, .project-card, .skill-item');
+const interactables = document.querySelectorAll('a, .project-card, .skill-item, .achievement-card, .education-card, .experience-card, .interest-card');
 interactables.forEach(el => {
   el.addEventListener('mouseenter', () => {
     cursorGlow.style.width = '400px';
